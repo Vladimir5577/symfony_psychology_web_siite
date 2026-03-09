@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ru">
+<html lang="en">
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -93,9 +93,9 @@
                 <span class="brand-dot" aria-hidden="true"></span>
                 <span>UFE School</span>
             </a>
-            <nav class="nav" aria-label="Навигация">
-                <a href="{{ path('app_web') }}#program">Программа</a>
-                <a href="{{ path('app_product') }}">Все продукты</a>
+            <nav class="nav" aria-label="Navigation">
+                <a href="{{ path('app_web') }}#program">Program</a>
+                <a href="{{ path('app_product') }}">All products</a>
             </nav>
         </div>
     </div>
@@ -111,9 +111,9 @@
             <div class="card-detail-img">
                 <img src="{{ ('uploads/images/' ~ product.image) | imagine_filter('medium') }}" alt="{{ product.name|e }}" />
             </div>
-            {% else %}
+                {% else %}
             <div class="card-detail-img" style="background: rgba(255,255,255,.04); min-height: 320px;">
-                <span class="muted2">Нет изображения</span>
+                <span class="muted2">No image</span>
             </div>
             {% endif %}
 
@@ -122,7 +122,7 @@
                     {% if product.price is not null %}
                         {{ product.price|number_format(0, '', ' ') }} ₽
                     {% else %}
-                        Продукт
+                        Product
                     {% endif %}
                 </div>
                 <h1 class="h1">{{ product.name }}</h1>
@@ -132,8 +132,8 @@
                 {% endif %}
 
                 <div class="btnrow">
-                    <a class="btn btn-lime" href="{{ path('app_web') }}#consultation">Консультация</a>
-                    <a class="btn btn-ghost" href="{{ path('app_web') }}#program">← К программе</a>
+                    <a class="btn btn-lime" href="{{ path('app_web') }}#consultation">Consultation</a>
+                    <a class="btn btn-ghost" href="{{ path('app_web') }}#program">← Back to program</a>
                 </div>
             </div>
         </div>

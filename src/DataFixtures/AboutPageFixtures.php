@@ -13,7 +13,7 @@ class AboutPageFixtures extends Fixture
     public function load(ObjectManager $manager): void
     {
         $page = new Page();
-        $page->setTitle('Обо мне');
+        $page->setTitle('About me');
         $page->setSlug('about');
         $page->setPosition(2);
         $page->setIsActive(true);
@@ -24,12 +24,12 @@ class AboutPageFixtures extends Fixture
             [
                 'title' => 'About hero',
                 'slug' => 'about_hero',
-                'description' => 'Hero-блок страницы «Обо мне»: заголовок и вступление.',
+                'description' => 'Hero block of the “About me” page: main heading and introduction.',
                 'position' => 0,
                 'posts' => [
                     [
-                        'title' => 'Обо мне',
-                        'description' => 'Я психолог, работаю со взрослыми в формате индивидуального консультирования. Помогаю разбираться в тревоге, стрессе, отношениях и кризисных состояниях. В работе опираюсь на доказательные подходы и принципы профессиональной этики: конфиденциальность, уважение к вашему выбору и темпу, отсутствие осуждения.',
+                        'title' => 'About me',
+                        'description' => 'I am a psychologist working with adults in the format of individual counselling. I help people with anxiety, stress, relationships, and crisis states. My work is grounded in evidence‑based approaches and professional ethics: confidentiality, respect for your choices and pace, and a non‑judgemental attitude.',
                         'position' => 0,
                         'image' => null,
                     ],
@@ -38,12 +38,12 @@ class AboutPageFixtures extends Fixture
             [
                 'title' => 'Mission / Story',
                 'slug' => 'about_mission',
-                'description' => 'Почему занимаюсь психологией и как вижу свою задачу.',
+                'description' => 'Why I work in psychology and how I see my role.',
                 'position' => 1,
                 'posts' => [
                     [
-                        'title' => 'Почему я в профессии',
-                        'description' => 'Верю, что каждому человеку важно иметь пространство, где можно быть услышанным и разбираться в своих переживаниях без давления и советов «как надо». Моя задача — не давать готовые решения, а создавать условия, в которых вы сможете лучше понимать себя, свои чувства и потребности и находить собственные ответы. В работе придерживаюсь научно обоснованных методов и не использую эзотерику, диагностку и прочие неподтверждённые практики.',
+                        'title' => 'Why I chose this profession',
+                        'description' => 'I believe everyone needs a space where they can be heard and can explore their experiences without pressure or advice on “how you should be”. My task is not to give ready‑made answers, but to create conditions in which you can better understand yourself, your feelings, and needs, and find your own solutions. I follow evidence‑based methods and do not use esoteric or unproven practices.',
                         'position' => 0,
                     ],
                 ],
@@ -51,27 +51,27 @@ class AboutPageFixtures extends Fixture
             [
                 'title' => 'Values / Approach',
                 'slug' => 'about_values',
-                'description' => 'Ценности и принципы работы.',
+                'description' => 'Values and principles of my work.',
                 'position' => 2,
                 'posts' => [
                     [
-                        'title' => 'Безопасность и принятие',
-                        'description' => 'Создаю пространство, в котором можно говорить о сложном без страха осуждения. Ваши чувства и опыт не оцениваются как «правильные» или «неправильные» — они принимаются как часть вашей истории.',
+                        'title' => 'Safety and acceptance',
+                        'description' => 'I create a space where you can talk about difficult things without fear of being judged. Your feelings and experiences are not labelled as “right” or “wrong” — they are accepted as part of your story.',
                         'position' => 0,
                     ],
                     [
-                        'title' => 'Конфиденциальность',
-                        'description' => 'Всё, чем вы делитесь на консультациях, остаётся между нами. Соблюдаю профессиональную этику и не разглашаю информацию третьим лицам. О границах конфиденциальности (редкие исключения по закону) говорю на первой встрече.',
+                        'title' => 'Confidentiality',
+                        'description' => 'Everything you share in sessions stays between us. I follow professional ethics and do not share your information with third parties. I explain the limits of confidentiality (rare, legally required exceptions) at the first meeting.',
                         'position' => 1,
                     ],
                     [
-                        'title' => 'Опора на научную базу',
-                        'description' => 'Использую методы с доказанной эффективностью и регулярно повышаю квалификацию. Не ставлю медицинские диагнозы и при необходимости порекомендую обратиться к психиатру или другому специалисту.',
+                        'title' => 'Evidence‑based practice',
+                        'description' => 'I use methods with proven effectiveness and regularly update my training. I do not make medical diagnoses and, if necessary, can recommend seeing a psychiatrist or another specialist.',
                         'position' => 2,
                     ],
                     [
-                        'title' => 'Ваш темп и ваши цели',
-                        'description' => 'Не подгоняю под «норму» и не навязываю длительность курса. Темп работы и цели определяем вместе; вы вправе в любой момент остановить или изменить формат консультаций.',
+                        'title' => 'Your pace and your goals',
+                        'description' => 'I do not try to fit you into a “norm” or impose the length of the work. We define the pace and goals together; you are free to stop or change the format of the sessions at any time.',
                         'position' => 3,
                     ],
                 ],
@@ -79,22 +79,22 @@ class AboutPageFixtures extends Fixture
             [
                 'title' => 'Education & credentials',
                 'slug' => 'about_education',
-                'description' => 'Образование и повышение квалификации.',
+                'description' => 'Education and ongoing professional development.',
                 'position' => 3,
                 'posts' => [
                     [
-                        'title' => 'Высшее образование',
-                        'description' => 'Психология (указать вуз и год окончания). Специализация: клиническая / общая / социальная психология (выберите и отредактируйте под себя).',
+                        'title' => 'Higher education',
+                        'description' => 'Psychology (add your university and graduation year). Specialisation: clinical / general / social psychology (edit to match your profile).',
                         'position' => 0,
                     ],
                     [
-                        'title' => 'Дополнительное обучение',
-                        'description' => 'Повышение квалификации в области психологического консультирования, краткосрочные программы по работе с тревогой, кризисами, парой (указать курсы и годы). Регулярно прохожу супервизию.',
+                        'title' => 'Additional training',
+                        'description' => 'Further education in psychological counselling, short‑term programmes on working with anxiety, crises, couples, etc. (add your courses and years). I regularly attend supervision.',
                         'position' => 1,
                     ],
                     [
-                        'title' => 'Членство и этика',
-                        'description' => 'Руководствуюсь этическим кодексом психолога (указать профессиональную ассоциацию при наличии). Работаю в рамках конфиденциальности и не разглашаю содержание консультаций.',
+                        'title' => 'Membership and ethics',
+                        'description' => 'I follow the ethical code of the psychological profession (add your professional association, if applicable). I work within the framework of confidentiality and do not disclose the content of sessions.',
                         'position' => 2,
                     ],
                 ],
@@ -102,12 +102,12 @@ class AboutPageFixtures extends Fixture
             [
                 'title' => 'Reassurance',
                 'slug' => 'about_reassurance',
-                'description' => 'Кратко о формате работы и первой встрече.',
+                'description' => 'Briefly about the format of work and the first meeting.',
                 'position' => 4,
                 'posts' => [
                     [
-                        'title' => 'С кем и как я работаю',
-                        'description' => 'Работаю со взрослыми (18+) в формате индивидуальных консультаций. Темы: тревога, стресс, выгорание, отношения, самооценка, кризисы, утрата. Первая встреча — это возможность познакомиться, рассказать о запросе и задать вопросы. Решение о продолжении работы всегда остаётся за вами. Если ваш запрос выходит за рамки моей компетенции, я честно скажу об этом и по возможности порекомендую, к кому обратиться.',
+                        'title' => 'Who I work with and how',
+                        'description' => 'I work with adults (18+) in an individual format. Topics include anxiety, stress, burnout, relationships, self‑esteem, crises, and loss. The first meeting is a chance to get to know each other, talk about your request, and ask questions. The decision about continuing is always yours. If your request lies outside my competence, I will say so honestly and, if possible, recommend colleagues.',
                         'position' => 0,
                     ],
                 ],

@@ -13,7 +13,7 @@ class BlogPageFixtures extends Fixture
     public function load(ObjectManager $manager): void
     {
         $page = new Page();
-        $page->setTitle('Блог');
+        $page->setTitle('Blog');
         $page->setSlug('blog');
         $page->setPosition(4);
         $page->setIsActive(true);
@@ -24,12 +24,12 @@ class BlogPageFixtures extends Fixture
             [
                 'title' => 'Blog hero',
                 'slug' => 'blog_hero',
-                'description' => 'Hero-блок страницы блога.',
+                'description' => 'Hero block of the blog page.',
                 'position' => 0,
                 'posts' => [
                     [
-                        'title' => 'Блог',
-                        'description' => 'Статьи о психологии, саморазвитии и практические заметки. Здесь я делюсь мыслями о тревоге, стрессе, отношениях и способах находить опору.',
+                        'title' => 'Blog',
+                        'description' => 'Articles about psychology, self‑development, and practical notes. Here I share thoughts about anxiety, stress, relationships, and ways to find support.',
                         'position' => 0,
                     ],
                 ],
@@ -37,12 +37,12 @@ class BlogPageFixtures extends Fixture
             [
                 'title' => 'Blog intro',
                 'slug' => 'blog_intro',
-                'description' => 'Краткое вступление к разделу статей.',
+                'description' => 'Short introduction to the articles section.',
                 'position' => 1,
                 'posts' => [
                     [
-                        'title' => 'О чём этот раздел',
-                        'description' => 'В блоге публикуются материалы образовательного характера: не замена консультации, а возможность чуть лучше разобраться в темах, которые часто поднимают клиенты. Новые статьи появляются по мере возможности.',
+                        'title' => 'What this section is about',
+                        'description' => 'The blog contains educational materials: not a replacement for personal counselling, but a way to better understand topics that often come up in sessions. New articles appear as time allows.',
                         'position' => 0,
                     ],
                 ],
@@ -50,60 +50,60 @@ class BlogPageFixtures extends Fixture
             [
                 'title' => 'Blog posts',
                 'slug' => 'blog_posts',
-                'description' => 'Список записей блога (заголовок = название статьи, description = краткое описание, image = имя файла в uploads/images или null).',
+                'description' => 'List of blog posts (title = article title, description = short summary, image = file name in uploads/images or null).',
                 'position' => 2,
                 'posts' => [
                     [
-                        'title' => 'Что такое первая консультация и зачем она нужна',
-                        'description' => 'На первой встрече мы знакомимся, вы рассказываете о запросе, я отвечаю на вопросы о формате работы. Разбираем, чего ожидать и как строится дальнейшая работа.',
+                        'title' => 'What is the first consultation and why it matters',
+                        'description' => 'At the first meeting we get acquainted: you tell me about your request, I answer questions about how we will work. We look at what to expect and how further work is organised.',
                         'position' => 0,
                         'image' => null,
                     ],
                     [
-                        'title' => 'Тревога: когда она нормальна, а когда стоит обратиться',
-                        'description' => 'Кратко о том, чем тревога отличается от страха, когда она в пределах нормы и в каких случаях имеет смысл идти к психологу или психиатру.',
+                        'title' => 'Anxiety: when it is normal and when to seek help',
+                        'description' => 'A brief look at how anxiety differs from fear, when it is within a normal range, and in which cases it makes sense to see a psychologist or psychiatrist.',
                         'position' => 1,
                         'image' => null,
                     ],
                     [
-                        'title' => 'Конфиденциальность в терапии: что это значит на практике',
-                        'description' => 'Что остаётся между вами и психологом, какие исключения бывают по закону и почему конфиденциальность — основа доверия в работе.',
+                        'title' => 'Confidentiality in therapy: what it means in practice',
+                        'description' => 'What stays between you and your psychologist, what rare legal exceptions exist, and why confidentiality is the basis of trust in therapy.',
                         'position' => 2,
                         'image' => null,
                     ],
                     [
-                        'title' => 'Стресс и выгорание: как распознать и что делать',
-                        'description' => 'Признаки хронического стресса и выгорания, отличия от обычной усталости. Практические шаги для профилактики и восстановления.',
+                        'title' => 'Stress and burnout: how to recognise them and what to do',
+                        'description' => 'Signs of chronic stress and burnout, how they differ from ordinary fatigue, and practical steps for prevention and recovery.',
                         'position' => 3,
                         'image' => null,
                     ],
                     [
-                        'title' => 'Работа с границами в отношениях',
-                        'description' => 'Почему трудно говорить «нет», как устанавливать границы без чувства вины и что делать, когда близкие на них реагируют болезненно.',
+                        'title' => 'Working with boundaries in relationships',
+                        'description' => 'Why it can be hard to say “no”, how to set boundaries without feeling guilty, and what to do when loved ones react painfully to them.',
                         'position' => 4,
                         'image' => null,
                     ],
                     [
-                        'title' => 'Сон и психическое здоровье',
-                        'description' => 'Связь сна с тревогой и настроением. Простые правила гигиены сна и когда нарушения сна — повод обратиться к специалисту.',
+                        'title' => 'Sleep and mental health',
+                        'description' => 'How sleep is connected with anxiety and mood. Simple sleep hygiene rules and when sleep problems are a reason to seek professional help.',
                         'position' => 5,
                         'image' => null,
                     ],
                     [
-                        'title' => 'Как выбрать психолога или психотерапевта',
-                        'description' => 'На что обращать внимание при поиске специалиста: образование, подход, первая встреча и личный комфорт в контакте.',
+                        'title' => 'How to choose a psychologist or therapist',
+                        'description' => 'What to pay attention to when choosing a specialist: education, approach, the first meeting, and your sense of comfort in contact.',
                         'position' => 6,
                         'image' => null,
                     ],
                     [
-                        'title' => 'Самокритика и внутренний критик',
-                        'description' => 'Откуда берётся жёсткая самокритика, чем она отличается от здоровой рефлексии и как с ней работать в терапии.',
+                        'title' => 'Self‑criticism and the inner critic',
+                        'description' => 'Where harsh self‑criticism comes from, how it differs from healthy reflection, and how to work with it in therapy.',
                         'position' => 7,
                         'image' => null,
                     ],
                     [
-                        'title' => 'Прокрастинация: что за ней стоит',
-                        'description' => 'Прокрастинация часто связана с тревогой, страхом оценки или перфекционизмом. Разбираем возможные причины и пути помощи.',
+                        'title' => 'Procrastination: what lies behind it',
+                        'description' => 'Procrastination is often linked to anxiety, fear of evaluation, or perfectionism. We explore possible reasons and ways of helping yourself.',
                         'position' => 8,
                         'image' => null,
                     ],

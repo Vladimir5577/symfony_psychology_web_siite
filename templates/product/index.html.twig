@@ -1,6 +1,6 @@
 {% extends 'base.html.twig' %}
 
-{% block title %}Продукты{% endblock %}
+{% block title %}Products{% endblock %}
 
 {% block stylesheets %}
     {{ parent() }}
@@ -9,10 +9,10 @@
 
 {% block body %}
 <div class="container py-4">
-    <h1 class="mb-4">Продукты</h1>
+    <h1 class="mb-4">Products</h1>
 
     {% if products is empty %}
-        <p>Нет продуктов.</p>
+        <p>No products.</p>
     {% else %}
         <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
             {% for product in products %}
@@ -23,7 +23,7 @@
                             <img src="{{ ('uploads/images/' ~ product.image) | imagine_filter('medium') }}" class="card-img-top" alt="{{ product.name }}" style="object-fit: cover; height: 200px;">
                         {% else %}
                             <div class="card-img-top bg-light d-flex align-items-center justify-content-center" style="height: 200px;">
-                                <span class="text-muted">Нет изображения</span>
+                                <span class="text-muted">No image</span>
                             </div>
                         {% endif %}
                         <div class="card-body">

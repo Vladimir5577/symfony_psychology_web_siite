@@ -13,7 +13,7 @@ class PricingPageFixtures extends Fixture
     public function load(ObjectManager $manager): void
     {
         $page = new Page();
-        $page->setTitle('Стоимость');
+        $page->setTitle('Pricing');
         $page->setSlug('pricing');
         $page->setPosition(6);
         $page->setIsActive(true);
@@ -24,12 +24,12 @@ class PricingPageFixtures extends Fixture
             [
                 'title' => 'Pricing hero',
                 'slug' => 'pricing_hero',
-                'description' => 'Hero-блок страницы стоимости.',
+                'description' => 'Hero block of the pricing page.',
                 'position' => 0,
                 'posts' => [
                     [
-                        'title' => 'Стоимость консультаций',
-                        'description' => 'Ниже — ориентировочные тарифы и правила оплаты, отмены и переноса. Точную стоимость одной сессии уточняйте при записи.',
+                        'title' => 'Session fees',
+                        'description' => 'Below you can see approximate rates and rules for payment, cancellation, and rescheduling. Please confirm the current fee per session when booking.',
                         'position' => 0,
                     ],
                 ],
@@ -37,22 +37,22 @@ class PricingPageFixtures extends Fixture
             [
                 'title' => 'Pricing rates',
                 'slug' => 'pricing_rates',
-                'description' => 'Тарифные карточки. У каждого поста: title = название плана, description = первая строка цена (например «3 000 ₽ / за сессию»), далее с новой строки — пункты списка.',
+                'description' => 'Pricing cards. For each post: title = plan name, description = first line with the price (for example “3 000 ₽ / per session”), followed by bullet‑style lines.',
                 'position' => 1,
                 'posts' => [
                     [
-                        'title' => 'Одна сессия',
-                        'description' => "3 000 ₽ / за сессию\n50–60 минут\nОчно или онлайн\nОплата до или после встречи",
+                        'title' => 'Single session',
+                        'description' => "3 000 ₽ / per session\n50–60 minutes\nIn‑person or online\nPayment before or after the session",
                         'position' => 0,
                     ],
                     [
-                        'title' => 'Пакет 5 сессий',
-                        'description' => "14 000 ₽\n5 сессий по 50–60 мин\nЭкономия 1 000 ₽\nОчно или онлайн",
+                        'title' => 'Package of 5 sessions',
+                        'description' => "14 000 ₽\n5 sessions of 50–60 minutes\nSave 1 000 ₽\nIn‑person or online",
                         'position' => 1,
                     ],
                     [
-                        'title' => 'Пакет 10 сессий',
-                        'description' => "27 000 ₽\n10 сессий по 50–60 мин\nЭкономия 3 000 ₽\nОчно или онлайн",
+                        'title' => 'Package of 10 sessions',
+                        'description' => "27 000 ₽\n10 sessions of 50–60 minutes\nSave 3 000 ₽\nIn‑person or online",
                         'position' => 2,
                     ],
                 ],
@@ -60,17 +60,17 @@ class PricingPageFixtures extends Fixture
             [
                 'title' => 'Pricing rules',
                 'slug' => 'pricing_rules',
-                'description' => 'Правила оплаты, отмены, переноса.',
+                'description' => 'Rules for payment, cancellation, and rescheduling.',
                 'position' => 2,
                 'posts' => [
                     [
-                        'title' => 'Оплата',
-                        'description' => 'Способы оплаты: банковская карта, перевод по реквизитам (уточняйте при записи). Оплата производится до или после сессии по договорённости.',
+                        'title' => 'Payment',
+                        'description' => 'Payment methods: bank card, bank transfer (details provided when booking). Payment is made before or after the session by agreement.',
                         'position' => 0,
                     ],
                     [
-                        'title' => 'Отмена и перенос',
-                        'description' => 'Прошу предупреждать об отмене или переносе не позднее чем за 24 часа до встречи. В этом случае мы перенесём сессию без дополнительной оплаты. При отмене в последний момент (менее чем за 24 часа) сессия может считаться проведённой и оплачивается — этот момент обсуждается при первой встрече.',
+                        'title' => 'Cancellation and rescheduling',
+                        'description' => 'Please let me know about cancellations or rescheduling no later than 24 hours before the session. In that case we can move the session without extra charge. If a session is cancelled at the last minute (less than 24 hours in advance), it may be considered as held and charged — we discuss this in detail at the first meeting.',
                         'position' => 1,
                     ],
                 ],
@@ -78,12 +78,12 @@ class PricingPageFixtures extends Fixture
             [
                 'title' => 'Pricing CTA',
                 'slug' => 'pricing_cta',
-                'description' => 'Призыв записаться.',
+                'description' => 'Call to action to book a session.',
                 'position' => 3,
                 'posts' => [
                     [
-                        'title' => 'Записаться и уточнить стоимость',
-                        'description' => 'Напишите или позвоните — назову актуальную стоимость сессии и предложу варианты времени для первой консультации.',
+                        'title' => 'Book and confirm the fee',
+                        'description' => 'Write or call — I will let you know the current fee per session and offer available time slots for the first consultation.',
                         'position' => 0,
                     ],
                 ],

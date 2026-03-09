@@ -13,7 +13,7 @@ class FaqPageFixtures extends Fixture
     public function load(ObjectManager $manager): void
     {
         $page = new Page();
-        $page->setTitle('Частые вопросы');
+        $page->setTitle('Frequently asked questions');
         $page->setSlug('faq');
         $page->setPosition(7);
         $page->setIsActive(true);
@@ -24,12 +24,12 @@ class FaqPageFixtures extends Fixture
             [
                 'title' => 'FAQ hero',
                 'slug' => 'faq_hero',
-                'description' => 'Hero-блок страницы FAQ.',
+                'description' => 'Hero block of the FAQ page.',
                 'position' => 0,
                 'posts' => [
                     [
-                        'title' => 'Частые вопросы',
-                        'description' => 'Ответы на типичные вопросы о консультациях, формате работы, оплате и конфиденциальности. Если вашего вопроса нет в списке — напишите или позвоните.',
+                        'title' => 'Frequently asked questions',
+                        'description' => 'Answers to common questions about counselling, the format of work, fees, and confidentiality. If your question is not listed here, feel free to call or write.',
                         'position' => 0,
                     ],
                 ],
@@ -37,18 +37,18 @@ class FaqPageFixtures extends Fixture
             [
                 'title' => 'FAQ items',
                 'slug' => 'faq_items',
-                'description' => 'Вопросы и ответы (title = вопрос, description = ответ).',
+                'description' => 'Questions and answers (title = question, description = answer).',
                 'position' => 1,
                 'posts' => [
-                    ['title' => 'Сколько длится одна сессия?', 'description' => 'Стандартная длительность — 50–60 минут. Точное время оговаривается на первой встрече и при необходимости может быть обсуждено снова.', 'position' => 0],
-                    ['title' => 'Как часто проходят консультации?', 'description' => 'Чаще всего клиенты выбирают встречи раз в неделю. При необходимости возможна иная частота (например, раз в две недели или интенсивнее в кризисный период) — обсуждается индивидуально.', 'position' => 1],
-                    ['title' => 'Всё конфиденциально?', 'description' => 'Да. Содержание консультаций не разглашается. Исключения строго ограничены законом (угроза жизни и т.п.) — о них я говорю на первой встрече. Данные из формы на сайте также не передаются третьим лицам.', 'position' => 2],
-                    ['title' => 'Онлайн или очно — что лучше?', 'description' => 'Оба формата эффективны. Онлайн удобен, если вы в другом городе или предпочитаете домашнюю обстановку. Очно подходит тем, кому важнее личный контакт и отдельное пространство. Выбор за вами.', 'position' => 3],
-                    ['title' => 'Как оплачиваются консультации?', 'description' => 'Оплата производится до или после сессии — по договорённости. Способы оплаты (карта, перевод и т.д.) обсуждаются при записи. Стоимость одной сессии указана на странице «Стоимость» и уточняется при обращении.', 'position' => 4],
-                    ['title' => 'Можно ли отменить или перенести встречу?', 'description' => 'Да. Прошу предупреждать об отмене или переносе не позднее чем за 24 часа. В этом случае мы перенесём сессию без дополнительной оплаты. При отмене в последний момент возможна оплата сессии по договорённости — это обсуждается заранее.', 'position' => 5],
-                    ['title' => 'Нужна ли подготовка к первой встрече?', 'description' => 'Специальной подготовки не требуется. Достаточно подумать, с чем вы хотите разобраться в первую очередь. Записать вопросы ко мне тоже можно — на первой встрече для этого есть время.', 'position' => 6],
-                    ['title' => 'Вы работаете с детьми / подростками / парами?', 'description' => 'В данном формате я работаю со взрослыми (18+) индивидуально. Если ваш запрос — работа с парой или с ребёнком, могу порекомендовать коллег, кто специализируется на этом.', 'position' => 7],
-                    ['title' => 'Ставите ли вы диагнозы? В чём разница с психиатром?', 'description' => 'Психолог не ставит медицинские диагнозы (например, депрессия, тревожное расстройство как диагнозы — это компетенция врача-психиатра). Я работаю с переживаниями, поведением, отношениями; при необходимости рекомендую обратиться к психиатру для диагностики или медикаментозной поддержки. Психиатр — врач, психолог — специалист без медицинского образования, мы можем дополнять друг друга.', 'position' => 8],
+                    ['title' => 'How long does one session last?', 'description' => 'Standard session length is 50–60 minutes. The exact time is agreed at the first meeting and can be revisited later if needed.', 'position' => 0],
+                    ['title' => 'How often do sessions take place?', 'description' => 'Most clients choose weekly sessions. A different frequency is possible (for example, every two weeks or more often during a crisis) — we discuss this individually.', 'position' => 1],
+                    ['title' => 'Is everything confidential?', 'description' => 'Yes. The content of sessions is not disclosed. Exceptions are strictly limited by law (threat to life, etc.) — I explain these at the first meeting. Data from the website form is also not shared with third parties.', 'position' => 2],
+                    ['title' => 'Which is better: online or in‑person?', 'description' => 'Both formats can be effective. Online sessions are convenient if you are in another city or prefer to stay at home. In‑person work suits those for whom direct contact and a separate space are important. The choice is yours.', 'position' => 3],
+                    ['title' => 'How are sessions paid for?', 'description' => 'Payment is made before or after the session — by agreement. Payment methods (card, bank transfer, etc.) are discussed when booking. The fee per session is listed on the “Pricing” page and can also be confirmed when you get in touch.', 'position' => 4],
+                    ['title' => 'Can I cancel or reschedule a session?', 'description' => 'Yes. Please let me know about cancellation or rescheduling at least 24 hours in advance. In that case we can move the session without extra charge. If a session is cancelled at the last moment, payment may still be required — we discuss this in advance.', 'position' => 5],
+                    ['title' => 'Do I need to prepare for the first meeting?', 'description' => 'You do not need any special preparation. It is enough to think about what you would like to focus on first. You can also write down questions for me — we will have time for them during the first session.', 'position' => 6],
+                    ['title' => 'Do you work with children, teenagers, or couples?', 'description' => 'In this practice I work with adults (18+) in an individual format. If your request is about couples therapy or work with a child, I can recommend colleagues who specialise in these areas.', 'position' => 7],
+                    ['title' => 'Do you make diagnoses? How is this different from a psychiatrist?', 'description' => 'A psychologist does not make medical diagnoses (for example, depression or anxiety disorder as a diagnosis — that is the responsibility of a psychiatrist). I work with experiences, behaviour, and relationships; if needed, I may recommend seeing a psychiatrist for diagnosis or medication. A psychiatrist is a medical doctor; a psychologist is a non‑medical mental health professional, and we can complement each other\'s work.', 'position' => 8],
                 ],
             ],
         ];

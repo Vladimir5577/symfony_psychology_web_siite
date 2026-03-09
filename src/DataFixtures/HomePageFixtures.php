@@ -13,7 +13,7 @@ class HomePageFixtures extends Fixture
     public function load(ObjectManager $manager): void
     {
         $page = new Page();
-        $page->setTitle('Главная');
+        $page->setTitle('Home');
         $page->setSlug('home');
         $page->setPosition(0);
         $page->setIsActive(true);
@@ -24,23 +24,23 @@ class HomePageFixtures extends Fixture
             [
                 'title' => 'Hero',
                 'slug' => 'hero',
-                'description' => 'Главный баннер на главной странице.',
+                'description' => 'Main banner on the home page.',
                 'position' => 0,
                 'posts' => [
                     [
-                        'title' => 'Психологическое консультирование в атмосфере принятия и доверия',
-                        'description' => 'Индивидуальные консультации для взрослых. Работаю с тревогой, стрессом, отношениями и кризисными состояниями. Опираюсь на доказательные методы и принципы профессиональной этики.',
+                        'title' => 'Psychological counselling in an atmosphere of acceptance and trust',
+                        'description' => 'Individual counselling for adults. I work with anxiety, stress, relationships, and crisis states, relying on evidence‑based methods and professional ethics.',
                         'position' => 0,
                         'image' => 'default_psychology_1.jpg',
                     ],
                     [
-                        'title' => 'Ваш запрос — в центре внимания',
-                        'description' => 'Не ставлю диагнозы и не даю советы «как жить». Помогаю разбираться в чувствах, находить опору и собственные решения. Темп и цели работы определяем вместе.',
+                        'title' => 'Your request is at the centre',
+                        'description' => 'I do not diagnose or give advice on “how to live”. I help you make sense of your feelings, find support and your own solutions. We decide on the pace and goals of work together.',
                         'position' => 1,
                     ],
                     [
-                        'title' => 'Первый шаг — запись на консультацию',
-                        'description' => 'Связаться можно по телефону или через форму на сайте. На первой встрече обсудим ваш запрос и формат работы. Без обязательств продолжить — решение всегда за вами.',
+                        'title' => 'The first step is to book a session',
+                        'description' => 'You can contact me by phone or via the form on the website. At the first meeting we will discuss your request and the format of the work. There is no obligation to continue — the decision is always yours.',
                         'position' => 2,
                     ],
                 ],
@@ -48,22 +48,22 @@ class HomePageFixtures extends Fixture
             [
                 'title' => 'Marketing row',
                 'slug' => 'marketing_block_row',
-                'description' => 'Ключевые преимущества формата работы.',
+                'description' => 'Key advantages of the way we work.',
                 'position' => 1,
                 'posts' => [
                     [
-                        'title' => 'Индивидуальные консультации',
-                        'description' => 'Работа один на один: только вы и психолог. Формат подстраивается под ваш запрос: краткосрочная поддержка или длительная работа над глубинными темами.',
+                        'title' => 'Individual consultations',
+                        'description' => 'One‑to‑one work: just you and the psychologist. The format adapts to your request: short‑term support or longer‑term work on deeper topics.',
                         'position' => 0,
                     ],
                     [
-                        'title' => 'Онлайн и очно',
-                        'description' => 'Консультации по видеосвязи (безопасная платформа) или очно в кабинете. Выбор формата — за вами, качество работы сохраняется в обоих вариантах.',
+                        'title' => 'Online and in‑person',
+                        'description' => 'Sessions via secure video platform or in‑person in the office. You choose the format — the quality of work is maintained in both options.',
                         'position' => 1,
                     ],
                     [
-                        'title' => 'Конфиденциальность и этика',
-                        'description' => 'Всё, что вы говорите на сессиях, остаётся между нами. Соблюдаю кодекс профессиональной этики психолога и не разглашаю информацию третьим лицам.',
+                        'title' => 'Confidentiality and ethics',
+                        'description' => 'Everything you say in sessions stays between us. I follow the professional code of ethics and do not share information with third parties.',
                         'position' => 2,
                     ],
                 ],
@@ -71,32 +71,32 @@ class HomePageFixtures extends Fixture
             [
                 'title' => 'Marketing featurette',
                 'slug' => 'marketing_block_featurette',
-                'description' => 'Подробнее о формате и принципах работы.',
+                'description' => 'More about the format and principles of the work.',
                 'position' => 2,
                 'posts' => [
                     [
-                        'title' => 'Как проходит первая консультация',
-                        'description' => 'На первой встрече мы знакомимся, вы рассказываете о запросе и ожиданиях, я отвечаю на вопросы о формате работы. Вы можете оценить, насколько вам комфортно, и принять решение о продолжении. Никаких обязательств — только ваш осознанный выбор.',
+                        'title' => 'What happens at the first session',
+                        'description' => 'At the first meeting we get acquainted: you tell me about your request and expectations, and I answer questions about how we will work. You can assess how comfortable you feel and decide whether to continue. There are no obligations — only your informed choice.',
                         'position' => 0,
                     ],
                     [
-                        'title' => 'На каких подходах основана работа',
-                        'description' => 'Опираюсь на методы, имеющие научное обоснование (в т.ч. когнитивно-поведенческий, гуманистический подход). Не использую эзотерику, диагностку по фото и прочие неподтверждённые практики. В фокусе — ваши цели и ваша система ценностей.',
+                        'title' => 'Approaches I work with',
+                        'description' => 'I rely on methods with scientific support (including cognitive‑behavioural and humanistic approaches). I do not use esoteric practices, “diagnostics by photo”, or other unproven methods. The focus is on your goals and your value system.',
                         'position' => 1,
                     ],
                     [
-                        'title' => 'Кому подходят консультации',
-                        'description' => 'Взрослым (18+), которые переживают тревогу, стресс, выгорание, сложности в отношениях или самооценке, кризисы и утраты. Не провожу работу с детьми и не подбираю медикаменты — при необходимости порекомендую обратиться к психиатру или другому специалисту.',
+                        'title' => 'Who these sessions are for',
+                        'description' => 'Adults (18+) who experience anxiety, stress, burnout, relationship or self‑esteem difficulties, crises, or losses. I do not work with children and do not prescribe medication — if needed, I can recommend seeing a psychiatrist or another specialist.',
                         'position' => 2,
                     ],
                     [
-                        'title' => 'Длительность сессии и курса',
-                        'description' => 'Одна сессия — 50–60 минут. Частота встреч (обычно 1 раз в неделю) и длительность работы обсуждаются индивидуально и могут меняться в процессе. Краткосрочная работа возможна, так же как и длительная.',
+                        'title' => 'Session length and duration of work',
+                        'description' => 'One session lasts 50–60 minutes. The frequency of meetings (usually once a week) and the duration of work are discussed individually and can change over time. Both short‑term and longer‑term work are possible.',
                         'position' => 3,
                     ],
                     [
-                        'title' => 'Запись, отмена и перенос',
-                        'description' => 'Записаться можно по телефону или через форму на сайте. Прошу отменять или переносить сессию не позднее чем за 24 часа — так я смогу предложить это время другому клиенту. При внезапной болезни или форс-мажоре обсудим перенос отдельно.',
+                        'title' => 'Booking, cancellation, and rescheduling',
+                        'description' => 'You can book a session by phone or via the form on the website. Please cancel or reschedule at least 24 hours in advance so I can offer this time to another client. In case of sudden illness or force majeure, we discuss rescheduling separately.',
                         'position' => 4,
                     ],
                 ],
@@ -104,42 +104,42 @@ class HomePageFixtures extends Fixture
             [
                 'title' => 'Themes / Topics',
                 'slug' => 'home_themes',
-                'description' => 'С какими запросами можно обратиться.',
+                'description' => 'What kind of issues you can bring to therapy.',
                 'position' => 3,
                 'posts' => [
                     [
-                        'title' => 'Тревога и паника',
-                        'description' => 'Генерализованная тревога, панические атаки, навязчивые мысли, хроническое напряжение. Работа над пониманием триггеров и стратегиями совладания.',
+                        'title' => 'Anxiety and panic',
+                        'description' => 'Generalised anxiety, panic attacks, intrusive thoughts, chronic tension. We work on understanding triggers and developing coping strategies.',
                         'position' => 0,
                     ],
                     [
-                        'title' => 'Стресс и выгорание',
-                        'description' => 'Профессиональное и эмоциональное выгорание, трудности с границами, ощущение «нет сил». Поддержка в восстановлении ресурса и пересмотре режима нагрузок.',
+                        'title' => 'Stress and burnout',
+                        'description' => 'Occupational and emotional burnout, difficulty setting boundaries, feeling like you “have no energy left”. Support in restoring your resources and revising your workload.',
                         'position' => 1,
                     ],
                     [
-                        'title' => 'Отношения и границы',
-                        'description' => 'Сложности в паре, с родственниками, коллегами; одиночество; зависимые отношения; выстраивание здоровых границ.',
+                        'title' => 'Relationships and boundaries',
+                        'description' => 'Difficulties in a couple, with relatives or colleagues; loneliness; dependent relationships; building healthy boundaries.',
                         'position' => 2,
                     ],
                     [
-                        'title' => 'Самооценка и самоопределение',
-                        'description' => 'Неуверенность, самокритика, сложности с выбором и целями, экзистенциальные и возрастные кризисы, поиск себя.',
+                        'title' => 'Self‑esteem and self‑definition',
+                        'description' => 'Insecurity, harsh self‑criticism, difficulties with choices and goals, existential or age‑related crises, searching for yourself.',
                         'position' => 3,
                     ],
                     [
-                        'title' => 'Утрата и горе',
-                        'description' => 'Поддержка в переживании потери близкого, развода, утраты здоровья или значимых жизненных опор. Без обесценивания чувств и без давления «быстрее справиться».',
+                        'title' => 'Loss and grief',
+                        'description' => 'Support in coping with the loss of a loved one, divorce, loss of health, or other important life anchors. No invalidation of your feelings and no pressure to “get over it quickly”.',
                         'position' => 4,
                     ],
                     [
-                        'title' => 'Депрессия и подавленность',
-                        'description' => 'Стойкое снижение настроения, апатия, потеря интереса к жизни. Работа над восстановлением контакта с собой и поиском опор. При необходимости — рекомендация обратиться к психиатру.',
+                        'title' => 'Low mood and depression',
+                        'description' => 'Persistently low mood, apathy, loss of interest in life. We work on restoring contact with yourself and finding sources of support. If needed, I may recommend seeing a psychiatrist.',
                         'position' => 5,
                     ],
                     [
-                        'title' => 'Семья и родительство',
-                        'description' => 'Сложности в отношениях с детьми или родителями, чувство вины, выгорание у родителей, конфликты поколений, границы в семье.',
+                        'title' => 'Family and parenting',
+                        'description' => 'Difficulties in relationships with children or parents, guilt, parental burnout, generational conflicts, and boundaries within the family.',
                         'position' => 6,
                     ],
                 ],
@@ -147,27 +147,27 @@ class HomePageFixtures extends Fixture
             [
                 'title' => 'How it works',
                 'slug' => 'home_how_it_works',
-                'description' => 'Шаги от первого контакта до начала работы.',
+                'description' => 'Steps from first contact to the start of our work.',
                 'position' => 4,
                 'posts' => [
                     [
-                        'title' => 'Свяжитесь со мной',
-                        'description' => 'Позвоните или напишите через форму на сайте. Кратко опишите, с чем хотите разобраться (по желанию). Я отвечу в течение 1–2 рабочих дней и предложу варианты времени для первой встречи.',
+                        'title' => 'Get in touch',
+                        'description' => 'Call me or write via the contact form. You can briefly describe what you would like to work on (if you wish). I usually reply within 1–2 working days and offer several time slots for the first meeting.',
                         'position' => 0,
                     ],
                     [
-                        'title' => 'Выберите время и формат',
-                        'description' => 'Договоримся о дате и времени первой консультации. Формат: онлайн (видеозвонок) или очная встреча в кабинете — как вам удобнее.',
+                        'title' => 'Choose time and format',
+                        'description' => 'We agree on the date and time of the first consultation. The format can be online (video call) or in‑person in the office — whichever is more convenient for you.',
                         'position' => 1,
                     ],
                     [
-                        'title' => 'Первая консультация',
-                        'description' => 'Обсудим ваш запрос, ваши ожидания и как строится работа. Вы сможете задать любые вопросы. После встречи вы решаете, хотите ли продолжать — без давления с моей стороны.',
+                        'title' => 'First consultation',
+                        'description' => 'We discuss your request, your expectations, and how the work is organised. You can ask any questions you have. After the meeting you decide whether you want to continue — without any pressure from me.',
                         'position' => 2,
                     ],
                     [
-                        'title' => 'Дальнейшая работа',
-                        'description' => 'Если решите продолжить — согласуем регулярность сессий и фокус работы. Темп и длительность курса мы можем корректировать по ходу дела.',
+                        'title' => 'Further work',
+                        'description' => 'If you decide to continue, we agree on the frequency of sessions and the focus of our work. We can adjust the pace and duration of the course as we go.',
                         'position' => 3,
                     ],
                 ],
@@ -175,12 +175,12 @@ class HomePageFixtures extends Fixture
             [
                 'title' => 'CTA',
                 'slug' => 'home_cta',
-                'description' => 'Призыв записаться на консультацию.',
+                'description' => 'Call to action to book a consultation.',
                 'position' => 5,
                 'posts' => [
                     [
-                        'title' => 'Готовы обсудить свой запрос?',
-                        'description' => 'Напишите или позвоните — мы согласуем время первой консультации. На встрече вы сможете рассказать о ситуации и задать любые вопросы о формате работы. Я отвечаю на обращения в течение 1–2 рабочих дней.',
+                        'title' => 'Ready to talk about your request?',
+                        'description' => 'Write or call — we will agree on a time for the first consultation. At the meeting you can describe your situation and ask any questions about the format of the work. I usually respond within 1–2 working days.',
                         'position' => 0,
                     ],
                 ],

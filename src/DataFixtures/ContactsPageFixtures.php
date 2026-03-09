@@ -13,7 +13,7 @@ class ContactsPageFixtures extends Fixture
     public function load(ObjectManager $manager): void
     {
         $page = new Page();
-        $page->setTitle('Контакты');
+        $page->setTitle('Contacts');
         $page->setSlug('contacts');
         $page->setPosition(3);
         $page->setIsActive(true);
@@ -24,12 +24,12 @@ class ContactsPageFixtures extends Fixture
             [
                 'title' => 'Contact hero',
                 'slug' => 'contact_hero_block',
-                'description' => 'Hero-блок страницы контактов: заголовок и вступление.',
+                'description' => 'Hero block of the contacts page: main heading and introduction.',
                 'position' => 0,
                 'posts' => [
                     [
-                        'title' => 'Связаться со мной',
-                        'description' => 'Записаться на консультацию можно по телефону, в мессенджерах (WhatsApp, Telegram) или через форму ниже. Опишите кратко ваш запрос (по желанию) — я отвечу в течение 1–2 рабочих дней и предложу варианты времени для первой встречи. Все данные обрабатываются конфиденциально.',
+                        'title' => 'Get in touch',
+                        'description' => 'You can book a consultation by phone, via messengers (WhatsApp, Telegram), or using the form below. You may briefly describe your request (if you wish) — I usually reply within 1–2 working days and offer time slots for the first meeting. All data is processed confidentially.',
                         'position' => 0,
                     ],
                 ],
@@ -37,22 +37,22 @@ class ContactsPageFixtures extends Fixture
             [
                 'title' => 'Contact info',
                 'slug' => 'contact_info_block',
-                'description' => 'Телефон, email, мессенджеры и часы приёма.',
+                'description' => 'Phone, email, messengers, and availability.',
                 'position' => 1,
                 'posts' => [
                     [
-                        'title' => 'Телефон',
-                        'description' => "+7 (XXX) XXX-XX-XX\nПн–Пт: 10:00–19:00 (звонки и сообщения). В нерабочие часы перезвоню в первый рабочий день.",
+                        'title' => 'Phone',
+                        'description' => "+7 (XXX) XXX-XX-XX\nMon–Fri: 10:00–19:00 (calls and messages). Outside these hours I will return your call on the next working day.",
                         'position' => 0,
                     ],
                     [
                         'title' => 'Email',
-                        'description' => "example@example.com\nОтвечаю в течение 1–2 рабочих дней. Для срочных вопросов лучше позвонить.",
+                        'description' => "example@example.com\nI usually reply within 1–2 working days. For urgent matters it is better to call.",
                         'position' => 1,
                     ],
                     [
-                        'title' => 'Мессенджеры и соцсети',
-                        'description' => "Telegram: @your_username\nWhatsApp: по номеру телефона\n(Укажите свои контакты и при необходимости добавьте ссылки на соцсети для информирования о практике.)",
+                        'title' => 'Messengers and social media',
+                        'description' => "Telegram: @your_username\nWhatsApp: via the phone number\n(Add your own contacts here and, if needed, links to social media where you share updates about your practice.)",
                         'position' => 2,
                     ],
                 ],
@@ -60,12 +60,12 @@ class ContactsPageFixtures extends Fixture
             [
                 'title' => 'Contact form',
                 'slug' => 'contact_form_block',
-                'description' => 'Текст над формой обратной связи.',
+                'description' => 'Text displayed above the contact form.',
                 'position' => 2,
                 'posts' => [
                     [
-                        'title' => 'Заявка на консультацию',
-                        'description' => "Заполните форму — я свяжусь с вами в течение 1–2 рабочих дней, чтобы согласовать время первой встречи. Укажите удобный способ связи (телефон, email, мессенджер). Всё, что вы напишете, остаётся конфиденциальным и не передаётся третьим лицам.",
+                        'title' => 'Request a consultation',
+                        'description' => "Fill out the form — I will contact you within 1–2 working days to arrange a time for the first meeting. Please indicate your preferred way of communication (phone, email, messenger). Everything you write is confidential and is not shared with third parties.",
                         'position' => 0,
                     ],
                 ],
@@ -73,12 +73,12 @@ class ContactsPageFixtures extends Fixture
             [
                 'title' => 'Contact reassurance',
                 'slug' => 'contact_reassurance_block',
-                'description' => 'О конфиденциальности и безопасности данных.',
+                'description' => 'About confidentiality and data security.',
                 'position' => 3,
                 'posts' => [
                     [
-                        'title' => 'Конфиденциальность',
-                        'description' => "Ваша конфиденциальность важна. Данные из формы и переписки не передаются третьим лицам и используются только для связи с вами и организации консультаций. Содержание консультаций не разглашается — об этом я говорю на первой встрече и придерживаюсь этического кодекса психолога.",
+                        'title' => 'Confidentiality',
+                        'description' => "Your confidentiality matters. Data from the form and our correspondence is not shared with third parties and is used only to contact you and organise sessions. The content of consultations is not disclosed — I explain this at the first meeting and follow the ethical code of the profession.",
                         'position' => 0,
                     ],
                 ],

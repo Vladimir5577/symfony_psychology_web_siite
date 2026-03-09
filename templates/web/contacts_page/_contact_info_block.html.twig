@@ -39,7 +39,7 @@
         </div>
         {% endif %}
     </div>
-    {# Social media row — только если есть контакты с slug facebook, instagram, telegram, whatsapp #}
+    {# Social media row — only if there are contacts with slug facebook, instagram, telegram, whatsapp #}
     {% if (contacts['facebook'] is defined and contacts['facebook'].contactValue) or (contacts['instagram'] is defined and contacts['instagram'].contactValue) or (contacts['telegram'] is defined and contacts['telegram'].contactValue) or (contacts['whatsapp'] is defined and contacts['whatsapp'].contactValue) %}
     <div class="row g-4 py-2 justify-content-center">
         {% if contacts['facebook'] is defined and contacts['facebook'].contactValue %}

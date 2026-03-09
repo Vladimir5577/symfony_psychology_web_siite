@@ -1,4 +1,4 @@
-{# Hero carousel — блоки из hero_block.posts #}
+{# Hero carousel — slides from hero_block.posts #}
 {% if hero_block and hero_block.posts|length > 0 %}
 <div class="container pt-4">
     <div id="heroCarousel" class="carousel slide mb-6" data-bs-ride="carousel">
@@ -29,7 +29,7 @@
                             {{ post.description|default('') }}
                         </p>
                         <p>
-                            <a class="btn btn-lg btn-primary" href="#">Подробнее</a>
+                            <a class="btn btn-lg btn-primary" href="#">Learn more</a>
                         </p>
                     </div>
                 </div>

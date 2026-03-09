@@ -15,13 +15,13 @@ class ConstactFixtures extends Fixture
                 'name' => 'Phone',
                 'slug' => 'phone',
                 'contactValue' => '+1 (123) 123-12-12',
-                'description' => 'Пн–Пт: 10:00–19:00 (звонки и сообщения). В нерабочие часы перезвоню в первый рабочий день.',
+                'description' => 'Mon–Fri: 10:00–19:00 (calls and messages). Outside these hours I will return your call on the next working day.',
             ],
             [
                 'name' => 'Email',
                 'slug' => 'email',
                 'contactValue' => 'hanna@example.com',
-                'description' => 'Отвечаю в течение 1–2 рабочих дней. Для срочных вопросов лучше позвонить.',
+                'description' => 'I usually reply within 1–2 working days. For urgent matters it is better to call.',
             ],
             [
                 'name' => 'Facebook',
